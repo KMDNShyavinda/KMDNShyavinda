@@ -14,7 +14,6 @@ Eastern University, Sri Lanka
 * 🌱 Continuously learning modern technologies and development practices
 * 💡 Interested in Software Development, Networking, and UI/UX Design
 * 🤝 Open to collaboration and internship opportunities
-* 📍 Based in Sri Lanka
 
 ---
 
