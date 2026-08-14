@@ -5,11 +5,11 @@
 <div align="center">
 
 <!-- ── HEADER BANNER ───────────────────────────────────────── -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,2,3&height=220&section=header&text=Dinuka%20Niroshan&fontSize=50&fontColor=fff&fontAlignY=35&desc=Computer%20Science%20Undergraduate%20%E2%80%A2%20Software%20Engineering%20%E2%80%A2%20UI%2FUX%20%E2%80%A2%20Sri%20Lanka%20%F0%9F%87%B1%F0%9F%87%B0&descSize=15&descAlignY=55&animation=twinkling" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,2,3&height=220&section=header&text=Dinuka%20Niroshan&fontSize=50&fontColor=fff&fontAlignY=35&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Development%20%E2%80%A2%20DevOps%20%E2%80%A2%20Sri%20Lanka%20%F0%9F%87%B1%F0%9F%87%B0&descSize=15&descAlignY=55&animation=twinkling" />
 
 <!-- ── TYPING ANIMATION ─────────────────────────────────────── -->
 <a href="https://github.com/KMDNShyavinda">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&multiline=false&width=650&lines=Computer+Science+Undergraduate+%F0%9F%8E%93;Building+Practical+Software+Projects+%F0%9F%92%BB;UI%2FUX+Design+%7C+Java+%7C+C%2B%2B;Networking+%26+System+Configuration+%F0%9F%8C%90;Looking+for+Internship+Opportunities+%F0%9F%9A%80;Let%27s+Collaborate+and+Build+Something+Great!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&multiline=false&width=650&lines=Full-Stack+Software+Engineer+%F0%9F%92%BB;Java+%7C+Spring+Boot+%7C+React.js+%F0%9F%9A%80;DevOps+%26+Cloud+Infrastructure+%E2%98%81%EF%B8%8F;Building+Scalable+Backend+Systems+%E2%9A%99%EF%B8%8F;Let%27s+Collaborate+and+Build+Something+Great!" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -49,38 +49,36 @@
 
 <img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" />
 
-👋 &nbsp;Hi! I'm **Dinuka Niroshan**, a passionate Computer Science Undergraduate from **Eastern University, Sri Lanka 🇱🇰**
+👋 &nbsp;Hi! I'm **Dinuka Niroshan**, a passionate Software Engineer and Full-Stack Developer from **Sri Lanka 🇱🇰**
 
-💻 &nbsp;I focus on building **practical software applications**, exploring **UI/UX design**, and mastering **networking technologies**.
+💻 &nbsp;I specialize in building **scalable web applications**, designing robust **REST APIs**, and managing **cloud infrastructure & DevOps pipelines**.
 
-🌱 &nbsp;Currently expanding my knowledge in **modern software development practices, OOP, and system design**.
+🌱 &nbsp;Highly experienced in **Java, Spring Boot, React.js, and Docker**, constantly expanding my architectural knowledge.
 
-🤝 &nbsp;Actively seeking **Internship opportunities** in Software Engineering or IT roles to apply my skills in the real world.
+🤝 &nbsp;Open to **Software Engineering roles** and exciting collaborative projects.
 
-💬 &nbsp;Ask me about **Java, C++, Figma, or Cisco Networking**.
+💬 &nbsp;Ask me about **Backend Architecture, CI/CD, or Full-Stack Development**.
 
 📫 &nbsp;Reach out to me at **your-email@example.com**
-
-⚡ &nbsp;Outside of coding, I enjoy learning about new tech trends and turning creative ideas into reality! 🚀
 
 <br clear="right"/>
 <div align="center">
 <table>
   <tr>
-    <td><b>🎓 Studying</b></td>
-    <td>Computer Science at Eastern University, Sri Lanka</td>
+    <td><b>💻 Building</b></td>
+    <td>Full-Stack Applications · Scalable APIs · CI/CD Pipelines</td>
   </tr>
   <tr>
-    <td><b>🌱 Learning</b></td>
-    <td>Advanced OOP Concepts · UI/UX Workflows · Full-Stack Basics</td>
+    <td><b>🌱 Expertise</b></td>
+    <td>Java Spring Boot · React Ecosystem · Containerization (Docker/K8s)</td>
   </tr>
   <tr>
-    <td><b>🛠 Focus Areas</b></td>
-    <td>Software Development · Network Configuration · Interface Prototyping</td>
+    <td><b>🛠 Domains</b></td>
+    <td>Frontend · Backend · DevOps · Database Architecture</td>
   </tr>
   <tr>
     <td><b>🤝 Open to</b></td>
-    <td>Software Engineering Internships · Collaborative Projects</td>
+    <td>Software Engineering Roles · Freelance · Collaborations</td>
   </tr>
   <tr>
     <td><b>📍 Based in</b></td>
@@ -98,21 +96,19 @@
 
 <div align="center">
 
-### Core Programming & Web
+### Frontend & Backend
 <p>
-  <img src="https://skillicons.dev/icons?i=java,cpp,c,html,css,js,python,mysql&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,php,java,spring,nodejs,express&theme=dark" />
 </p>
 
-### Design, Tools & Version Control
+### DevOps, Cloud & Databases
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,git,github,vscode,eclipse,postman&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,gitlab,githubactions,postgres,mysql,mongodb&theme=dark" />
 </p>
 
-### Networking & Infrastructure
+### Tools & IDEs
 <p>
-  <img src="https://img.shields.io/badge/Cisco_Networking-%231BA0D7.svg?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/Network_Troubleshooting-%23FF0000.svg?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman,swagger,vscode,idea,python&theme=dark" />
 </p>
 
 </div>
@@ -121,9 +117,102 @@
 
 ---
 
+<!-- ══════════════  DETAILED SKILLS  ════════════════════════════ -->
+
+## 📊 &nbsp;Detailed Skill Proficiencies
+
+<table>
+<tr>
+<td valign="top" width="33%">
+
+### 🎨 Frontend Development
+| Skill | Proficiency |
+| :--- | :---: |
+| **React.js** | 90% |
+| **TypeScript** | 85% |
+| **HTML5** | 92% |
+| **CSS3** | 88% |
+| **Tailwind CSS** | 90% |
+| **PHP** | 80% |
+
+</td>
+<td valign="top" width="33%">
+
+### ⚙️ Backend Development
+| Skill | Proficiency |
+| :--- | :---: |
+| **Java** | 88% |
+| **Spring Boot** | 88% |
+| **Spring Security** | 85% |
+| **REST API** | 88% |
+| **Maven** | 82% |
+| **Node.js** | 85% |
+| **Express.js** | 85% |
+
+</td>
+<td valign="top" width="33%">
+
+### 🗄️ Databases
+| Skill | Proficiency |
+| :--- | :---: |
+| **PostgreSQL** | 85% |
+| **MySQL** | 88% |
+| **MongoDB** | 82% |
+| **SQL Server** | 80% |
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td valign="top" width="33%">
+
+### 🚀 DevOps & Cloud
+| Skill | Proficiency |
+| :--- | :---: |
+| **AWS** | 82% |
+| **Docker** | 85% |
+| **Kubernetes** | 80% |
+| **Jenkins** | 82% |
+| **GitLab CI** | 80% |
+| **GitHub Actions** | 82% |
+| **CI/CD Pipelines** | 85% |
+
+</td>
+<td valign="top" width="33%">
+
+### 🛠️ Tools & Testing
+| Skill | Proficiency |
+| :--- | :---: |
+| **Git** | 90% |
+| **GitHub** | 92% |
+| **Postman (API Testing)** | 88% |
+| **Swagger** | 85% |
+
+</td>
+<td valign="top" width="33%">
+
+### 💻 IDEs & Languages
+| Skill | Proficiency |
+| :--- | :---: |
+| **VS Code** | 92% |
+| **IntelliJ IDEA** | 88% |
+| **Java** | 88% |
+| **JavaScript** | 90% |
+| **Python** | 85% |
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+---
+
 <!-- ════════════════  GITHUB STATS  ════════════════════════════ -->
 
-## 📊 &nbsp;GitHub Analytics
+## 📈 &nbsp;GitHub Analytics
 
 <div align="center">
 
@@ -138,99 +227,6 @@
   </tr>
 </table>
 
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KMDNShyavinda&theme=github_dark_dimmed&hide_border=true&layout=compact&langs_count=6&title_color=58A6FF&bg_color=22272e" width="415" />
-
-</div>
-
-<br/>
-
----
-
-<!-- ══════════════  PROFILE SUMMARY CARD  ═══════════════════════ -->
-
-## 🎯 &nbsp;Profile Summary
-
-<div align="center">
-
-[![profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KMDNShyavinda&theme=github_dark)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-
-<table border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KMDNShyavinda&theme=github_dark" width="270" /></td>
-    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KMDNShyavinda&theme=github_dark" width="270" /></td>
-    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KMDNShyavinda&theme=github_dark&utcOffset=5.5" width="270" /></td>
-  </tr>
-</table>
-
-</div>
-
-<br/>
-
-<!-- ══════════════  CONTRIBUTION GRAPH  ══════════════════════════ -->
-
-## 📈 &nbsp;Contribution Activity
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=KMDNShyavinda&bg_color=22272e&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&area_color=58A6FF&hide_border=true&custom_title=Dinuka's+Contribution+Graph)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
-<br/>
-
----
-
-<!-- ══════════════  SKILLS & EXPERIENCE  ═════════════════════════ -->
-
-## 💼 &nbsp;Detailed Skills
-
-<div align="center">
-
-| Domain | Skills |
-|:---|:---|
-| **Programming** | Java · C++ · Object-Oriented Programming (OOP) · C · Python Basics |
-| **Web Basics** | HTML5 · CSS3 · JavaScript |
-| **UI/UX Design** | Figma · Wireframing · Prototyping · User-Centric Design Principles |
-| **Networking** | Cisco Networking Basics · Routing & Switching · Network Configuration & Troubleshooting |
-| **Databases** | MySQL · Database Management Basics |
-| **Tools & Version Control** | Git · GitHub · VS Code · Eclipse IDE |
-
-</div>
-
-<br/>
-
----
-
-<!-- ══════════════  2026 GOALS  ════════════════════════════════════ -->
-
-## 🎯 &nbsp;2026 Milestones
-
-<div align="center">
-
-| # | Goal | Status |
-|:---:|:---|:---:|
-| 01 | 💼 Secure a Software Engineering or IT Internship | 🔄 In Progress |
-| 02 | 🎓 Successfully complete my Computer Science degree | 🔄 In Progress |
-| 03 | 🎨 Build and publish a comprehensive UI/UX portfolio | 🔄 In Progress |
-| 04 | 💻 Develop a full-scale practical software project | 🎯 Target |
-| 05 | ⭐ Reach 50+ GitHub stars across personal repositories | 🎯 Target |
-
-</div>
-
-<br/>
-
----
-
-<!-- ══════════════  QUOTE  ══════════════════════════════════════════ -->
-
-## 💭 &nbsp;Dev Quote
-
-<div align="center">
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&animation=grow_out_in)
-
 </div>
 
 <br/>
@@ -243,21 +239,12 @@
 
 <div align="center">
 
-> *I'm always open to discussing new opportunities, ideas, and collaborations.*
-> *Whether it's software engineering, design, or networking, feel free to reach out!*
-
-<br/>
-
 <a href="https://linkedin.com/in/your-linkedin">
   <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 &nbsp;
 <a href="mailto:your-email@example.com">
   <img src="https://img.shields.io/badge/Gmail-Send%20a%20Mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://instagram.com/your-instagram">
-  <img src="https://img.shields.io/badge/Instagram-Follow%20Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
 </div>
@@ -271,7 +258,5 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,2,3&height=120&section=footer&animation=twinkling" />
-
-<sub>⭐ <b>Found my profile interesting? Consider starring my repos — it motivates me to build more!</b> ⭐</sub>
 
 </div>
